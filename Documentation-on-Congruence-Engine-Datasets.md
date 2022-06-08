@@ -6,6 +6,6 @@ Congruence Datasets Wiki
 * Examples and examples of mark-down files to describe datasets
 * Discussion of visability of private / public data sets
 * Discussion of use cases
-* Discussion of database hosting (private / public)
+* Discussion of dataset hosting (private datasets / sensitive datasets / extra large datasets ie. >100GB+)
 * Discussion of where else secondary copies of adapt might be uploaded
 * Discussion or suggested additions to this document / wiki 
