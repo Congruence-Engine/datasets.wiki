@@ -2,9 +2,14 @@ Congruence Datasets Wiki
 
 ### This Wiki should be used to discus the datasets both used **and** produced by the Congruence project.
 
-[Dataset Card Template](https://github.com/Congruence-Engine/datasets/blob/main/Example%20Dataset.md)
-[Example Dataset Card]https://github.com/Congruence-Engine/datasets/blob/main/smg/smg_peopleandcompanies.md
+#### Dataset Cards
 
+To be used in the CE public datasets [repo](https://github.com/Congruence-Engine/datasets )
+
+* [Dataset Card Template](https://github.com/Congruence-Engine/datasets/blob/main/Example%20Dataset.md)
+* [Example Dataset Card](https://github.com/Congruence-Engine/datasets/blob/main/smg/smg_peopleandcompanies.md)
+
+#### Discussion points
 * Process for adding datasets
 * Discussion and examples of folder format
 * Examples and examples of mark-down files to describe datasets
